@@ -1,0 +1,15 @@
+bin/
+obj/
+.vs/
+*.dll
+*.exe
+*.pdb
+*.user
+*.log
+*.reg
+*.zip
+*.lnk
+*.xml
+*.ini
+*.jsonl
+*.db
