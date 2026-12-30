@@ -41,7 +41,7 @@ Copyright (c) 2026 PinTabs project。個人の私的な非商用利用と非営�
 
 ## QT Explorer（SessionLaunch）との併用
 
-開発時は、QTTabBar を表示するための個人用ランチャー「QT Explorer」（SessionLaunch for QTTabBar）と PinTabs を併用する環境を想定していました。**PinTabs の利用にこのランチャーは不要です。** QTTabBar が表示されているウィンドウでも、起動経路やほかの拡張機能との組み合わせによって中クリックの挙動が異なる可能性があります。問題が起きた場合は、同じフォルダーで起動方法だけを変え、左欄と右側の一覧を分けて比較してください。
+開発時は、QTTabBar を表示するための個人用ランチャー「QT Explorer」（[SessionLaunch for QTTabBar](https://github.com/ster1234/SessionLaunch-for-QTTabBar)）と PinTabs を併用する環境を想定していました。**PinTabs の利用にこのランチャーは不要です。** QTTabBar が表示されているウィンドウでも、起動経路やほかの拡張機能との組み合わせによって中クリックの挙動が異なる可能性があります。問題が起きた場合は、同じフォルダーで起動方法だけを変え、左欄と右側の一覧を分けて比較してください。
 
 ## 使う前に
 
